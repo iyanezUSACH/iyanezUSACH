@@ -27,4 +27,6 @@ Magíster en Big Data & Data Science (UCM). Trabajo en la intersección entre an
 
 ## 📫 Contacto
 
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--0360--1559-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0006-0360-1559)
+
 ignacio.yanez.h@usach.cl
